@@ -243,6 +243,11 @@ h2.section-title{
 }
 .about-tag:hover { background: rgba(124,106,255,0.14); transform: translateY(-1px); }
 
+/* ── RESUME COLS ── */
+.resume-cols{display:grid; grid-template-columns:1fr 1fr; gap:2.5rem; margin-top:2rem;}
+.resume-group-label{font-family:var(--font-head); font-size:14px; font-weight:600; color:var(--fg); margin-bottom:1.2rem; padding-bottom:0.5rem; border-bottom:1px solid var(--border);}
+.tl-badge{display:inline-block; font-size:11px; font-family:var(--font-mono); color:var(--accent2); background:rgba(124,106,255,0.08); border:1px solid rgba(124,106,255,0.2); border-radius:4px; padding:1px 7px; margin-top:4px;}
+@media(max-width:768px){.resume-cols{grid-template-columns:1fr;}}
 /* ── SKILLS ── */
 .skills-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:1rem; margin-top:2.5rem;}
 .skill-category{background:var(--bg2); border:1px solid var(--border); border-radius:14px; padding:1.5rem; transition:border-color 0.2s;}
@@ -395,7 +400,7 @@ footer{padding:2rem 3.5rem; text-align:center; border-top:1px solid var(--border
 
     <div class="about-paras">
       <p class="about-p">
-        I'm a Computer Engineering undergraduate at the University of Peradeniya, driven by one belief- 
+        I'm a Computer Engineering undergraduate at the University of Peradeniya, driven by one belief — 
         technology is most powerful when it solves problems people actually live with. 
         From building real-time IoT systems that monitor crops in the field, to designing emergency 
         response networks that connect first responders within seconds, my work sits at the intersection 
@@ -403,7 +408,7 @@ footer{padding:2rem 3.5rem; text-align:center; border-top:1px solid var(--border
         embedded systems, cloud infrastructure, and machine learning to every project I take on.
       </p>
       <p class="about-p">
-        Beyond the code, I'm fascinated by the bigger picture - how intelligent systems can predict 
+        Beyond the code, I'm fascinated by the bigger picture — how intelligent systems can predict 
         failures before they happen, how edge computing can bring AI to places with no reliable internet, 
         and how well-designed software can quietly transform how communities work, travel, and stay safe. 
         I thrive in collaborative, fast-moving environments where curiosity is a skill and shipping 
@@ -471,32 +476,55 @@ footer{padding:2rem 3.5rem; text-align:center; border-top:1px solid var(--border
   <section id="resume" class="fade-in">
     <p class="section-eyebrow">04 · Resume</p>
     <h2 class="section-title">Education & Experience</h2>
-    <div class="timeline">
-      <div class="timeline-item current">
-        <div class="timeline-dot">🎓</div>
-        <div class="timeline-content">
-          <div class="timeline-period">Feb 2022 — Present</div>
-          <div class="timeline-title">B.Sc. Engineering (Hons) — Computer Engineering</div>
-          <div class="timeline-org">University of Peradeniya · Faculty of Engineering</div>
-          <div class="timeline-detail">Specializing in Computer Engineering with focus on software systems, computer architecture, embedded systems, and cloud computing.</div>
+
+    <div class="resume-cols">
+      <!-- EDUCATION -->
+      <div>
+        <div class="resume-group-label">🎓 Education</div>
+        <div class="timeline">
+          <div class="timeline-item current">
+            <div class="timeline-dot">🏛️</div>
+            <div class="timeline-content">
+              <div class="timeline-period">2022 — 2026</div>
+              <div class="timeline-title">B.Sc. Hons (Engineering) — Computer Engineering</div>
+              <div class="timeline-org">University of Peradeniya</div>
+              <div class="timeline-detail">Undergraduate | Department of Computer Engineering | Faculty of Engineering, University of Peradeniya.</div>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot">🏫</div>
+            <div class="timeline-content">
+              <div class="timeline-period">2018 — 2022</div>
+              <div class="timeline-title">G.C.E. Advanced Level — Physical Sciences</div>
+              <div class="timeline-org">Richmond College</div>
+              <div class="timeline-detail">Physical Science stream · GCE A/L 2021 · Achieved 3A's — Combined Mathematics, Physics, Chemistry.</div>
+            </div>
+          </div>
         </div>
       </div>
-      <div class="timeline-item">
-        <div class="timeline-dot">🏫</div>
-        <div class="timeline-content">
-          <div class="timeline-period">G.C.E. Advanced Level</div>
-          <div class="timeline-title">Physical Science Stream</div>
-          <div class="timeline-org">Dharmasoka College, Ambalangoda</div>
-          <div class="timeline-detail">Combined Mathematics, Physics, Chemistry — qualified for Engineering Faculty.</div>
-        </div>
-      </div>
-      <div class="timeline-item current">
-        <div class="timeline-dot">🏆</div>
-        <div class="timeline-content">
-          <div class="timeline-period">2022 — Present</div>
-          <div class="timeline-title">Academic Projects & Achievements</div>
-          <div class="timeline-org">University of Peradeniya & GitHub</div>
-          <div class="timeline-detail">Built full-stack systems, IoT solutions, and contributed to group engineering projects. Strong analytical, teamwork, and communication skills developed through hands-on experience.</div>
+
+      <!-- EXPERIENCE -->
+      <div>
+        <div class="resume-group-label">💼 Experience</div>
+        <div class="timeline">
+          <div class="timeline-item current">
+            <div class="timeline-dot">👨‍🏫</div>
+            <div class="timeline-content">
+              <div class="timeline-period">Nov 2024 — May 2025 · 7 mos</div>
+              <div class="timeline-title">Casual Instructor — CO1010 Programming for Engineers I</div>
+              <div class="timeline-org">University of Peradeniya · Part-time</div>
+              <div class="timeline-detail">Taught introductory programming to engineering undergraduates. Kandy District, Central Province, Sri Lanka. <span class="tl-badge">Python</span></div>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot">🎨</div>
+            <div class="timeline-content">
+              <div class="timeline-period">Sep 2024 — Jun 2025 · 10 mos</div>
+              <div class="timeline-title">Editor</div>
+              <div class="timeline-org">Art Circle · Faculty of Engineering, University of Peradeniya</div>
+              <div class="timeline-detail">Served as Editor for the Art Circle student society at the Faculty of Engineering. <span class="tl-badge">Music</span></div>
+            </div>
+          </div>
         </div>
       </div>
     </div>
